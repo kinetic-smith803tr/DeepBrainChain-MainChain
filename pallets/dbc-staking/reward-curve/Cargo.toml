@@ -1,5 +1,5 @@
 [package]
-name = "pallet-staking-reward-curve"
+name = "pallet-staking-reward-curve2"
 version = "3.0.0"
 authors = ["Parity Technologies <admin@parity.io>"]
 edition = "2021"
