@@ -3,7 +3,7 @@
   "id": "dbc_network_main",
   "chainType": "Live",
   "bootNodes": [
-    "/ip4/8.214.55.62/tcp/8946/p2p/12D3KooWFDryiqBN9fiWTeW3P35LMzh1mVhvAKUQuhSuViH9nTcK"
+    "/ip4/8.214.76.106/tcp/8946/ws/p2p/12D3KooWARSAWy6vzQ15a6d1js6ADMfstZ6suoujz99XwdcRXGGH"
   ],
   "telemetryEndpoints": [
     [
