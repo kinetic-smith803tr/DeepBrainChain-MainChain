@@ -11,7 +11,6 @@ pub use sp_keyring::{
 };
 
 use rent_machine::{MachineRentOrder, RentInfo};
-use RentMachine;
 
 type BalanceOf<Test> = <<Test as rent_machine::Config>::Currency as Currency<
     <Test as frame_system::Config>::AccountId,
